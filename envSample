@@ -1,0 +1,11 @@
+# eSewa Configuration
+ESEWA_MERCHANT_CODE=EPAYTEST
+ESEWA_SECRET_KEY=8gBm/:&EnhH.1/q
+SUCCESS_URL=http://localhost:5173/payment-success
+FAILURE_URL=http://localhost:5173/payment-failure
+
+# MongoDB Configuration
+MONGODB_URI=MONGODB_URI=mongodb+srv://gautam629:bNZNGfUOmsJKGHzd@cluster0.iq1s9uw.mongodb.net/esewa
+
+# Server Configuration
+PORT=3001
